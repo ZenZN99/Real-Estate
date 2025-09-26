@@ -1,0 +1,17 @@
+@import "tailwindcss";
+*{
+    scroll-behavior: smooth;
+}
+
+.bg{
+    background: linear-gradient(#000000be , #000000ac), url('/bg.jpg') no-repeat;
+    width: 100%;
+    min-height: 780px;
+    background-size: cover;
+    background-position: center;
+
+}
+
+button{
+    cursor: pointer;
+}
